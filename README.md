@@ -1,5 +1,7 @@
 # Hanir & Darshana — Engagement Invitation
 
+**Live:** https://hanir-darshana-engagement.vercel.app/
+
 A one-page website for the engagement ceremony of **Hanir** and **Darshana**.
 It is plain HTML, CSS and a little JavaScript, with no build step and no animation.
 
@@ -23,7 +25,7 @@ It is plain HTML, CSS and a little JavaScript, with no build step and no animati
 ├── public/
 │   └── images/
 │       ├── couple.png         # couple illustration (transparent PNG)
-│       └── og-image.png       # full card image used for link previews
+│       └── og-image.jpg       # 1200×630 link-preview image for WhatsApp, Facebook and X (~107 KB)
 └── README.md
 ```
 
@@ -60,6 +62,20 @@ Everything is in `index.html`:
 
 ## Deploying
 
-This is a static site, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages. Publish the folder as it is.
+The site is hosted on **Vercel** and redeploys automatically on every push to `master`.
 
-After deploying, change the `og:image` and `twitter:image` meta tags in `index.html` to the full URL, for example `https://your-domain/public/images/og-image.png`. WhatsApp and other apps only show the preview image when the URL is absolute.
+Vercel project settings:
+- **Application Preset:** `Other`
+- **Root Directory:** `./`
+- **Output Directory:** override it to `.`. Otherwise Vercel publishes only the `public/` folder and `index.html` returns 404.
+- **Build Command:** none
+
+Any other static host, such as GitHub Pages, Netlify or Cloudflare Pages, also works. Publish the folder as it is.
+
+## Link preview (WhatsApp, Facebook, X)
+
+The Open Graph and Twitter meta tags in `index.html` point to `public/images/og-image.jpg` by its full URL. WhatsApp needs a full `https://` URL, and works best with a 1200×630 image under 300 KB.
+
+If the site moves to a new address, update `og:url`, `og:image`, `og:image:secure_url`, `twitter:url`, `twitter:image` and the `canonical` link.
+
+WhatsApp keeps the first preview it fetches. To see a changed preview, share the link with something added to the end, such as `?v=2`. You can check what Facebook and WhatsApp fetch with the [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/).
