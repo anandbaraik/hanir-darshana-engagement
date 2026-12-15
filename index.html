@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hanir &amp; Darshana — Engagement Invitation</title>
+  <meta name="title" content="Hanir &amp; Darshana — Engagement Invitation">
+  <meta name="description" content="Engagement Ceremony • Wednesday, 16 December 2026 • 11 AM • Khote Nagar, Jalgaon">
+  <meta name="theme-color" content="#fffaf0">
+
+  <!-- Open Graph / WhatsApp / Facebook
+       Once deployed, replace ./public/images/og-image.png with the full absolute URL
+       (e.g. https://your-domain/public/images/og-image.png) so link previews show the image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hanir &amp; Darshana — Engagement Invitation">
+  <meta property="og:description" content="Engagement Ceremony • Wednesday, 16 December 2026 • 11 AM • Khote Nagar, Jalgaon">
+  <meta property="og:image" content="./public/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1600">
+  <meta property="og:image:alt" content="Hanir &amp; Darshana — Engagement Invitation">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hanir &amp; Darshana — Engagement Invitation">
+  <meta name="twitter:description" content="Engagement Ceremony • Wednesday, 16 December 2026 • 11 AM • Khote Nagar, Jalgaon">
+  <meta name="twitter:image" content="./public/images/og-image.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --maroon-deep: #4a0c17;
+      --maroon-rich: #6b1424;
+      --wine: #58111a;
+      --gold-primary: #b8860b;
+      --gold-bright: #d4af37;
+      --gold-dark: #8c6314;
+      --ink-dark: #2c1218;
+      --ink-muted: #5c3b42;
+      --bg-cream: #fffaf0;
+      --bg-page: #f6eedd;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--ink-dark);
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(255, 250, 240, 0.9) 0%, transparent 60%),
+        radial-gradient(circle, rgba(184, 134, 11, 0.10) 1px, transparent 1px);
+      background-size: 100% 100%, 22px 22px;
+    }
+
+    /* =========================================================
+       PAGE + CARD (single stacked column at every width)
+       ========================================================= */
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 32px 16px;
+    }
+
+    .invite-card {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 50% 100%, rgba(184, 134, 11, 0.12) 0%, transparent 65%),
+        radial-gradient(circle, rgba(184, 134, 11, 0.07) 1px, transparent 1px);
+      background-size: 100% 100%, 22px 22px;
+      border: 1.5px solid rgba(184, 134, 11, 0.55);
+      border-radius: 6px;
+      box-shadow: 0 14px 40px rgba(74, 12, 23, 0.16);
+      padding: 26px 30px 34px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Inner frame line — echoes the printed card's double border */
+    .invite-card::before {
+      content: '';
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(184, 134, 11, 0.45);
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .card-corner {
+      position: absolute;
+      width: 54px;
+      height: 54px;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .card-corner svg { width: 100%; height: 100%; display: block; }
+    .card-corner.tl { top: 4px; left: 4px; }
+    .card-corner.tr { top: 4px; right: 4px; transform: scaleX(-1); }
+    .card-corner.bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+    .card-corner.br { bottom: 4px; right: 4px; transform: scale(-1, -1); }
+
+    /* All content sits above the watermark and frame */
+    .card-content {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    /* =========================================================
+       1. SACRED HEADER
+       ========================================================= */
+    .card-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .shloka-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 6px 18px;
+      background-color: rgba(255, 250, 240, 0.94);
+      background-image: radial-gradient(circle, rgba(184, 134, 11, 0.22) 1.2px, transparent 1.2px);
+      background-size: 8px 8px;
+      border: 1px solid rgba(184, 134, 11, 0.55);
+      border-radius: 30px;
+      box-shadow:
+        0 0 0 2px rgba(255, 250, 240, 0.8),
+        0 3px 12px rgba(44, 18, 24, 0.12);
+    }
+
+    .shloka-flourish {
+      width: 36px;
+      height: 14px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .shloka-title {
+      font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+      font-size: 19px;
+      color: var(--wine);
+      line-height: 1.25;
+      letter-spacing: 0.6px;
+      white-space: nowrap;
+    }
+
+    .header-toran-pattern {
+      width: 100%;
+      max-width: 260px;
+      height: 11px;
+      margin: 3px auto 0;
+      opacity: 0.85;
+    }
+    .header-toran-pattern svg { width: 100%; height: 100%; display: block; }
+
+    /* =========================================================
+       2. COUPLE ILLUSTRATION IN A GOLD ARCH
+       ========================================================= */
+    .arch-section {
+      position: relative;
+      width: 100%;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .arch-frame {
+      position: relative;
+      width: min(100%, 340px);
+      aspect-ratio: 100 / 112;
+    }
+
+    .arch-outline,
+    .arch-outline-inner {
+      position: absolute;
+      overflow: visible;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .arch-outline { inset: 0; width: 100%; height: 100%; }
+    .arch-outline-inner { inset: 7px; width: calc(100% - 14px); height: calc(100% - 14px); }
+
+    .arch-window {
+      position: absolute;
+      inset: 7px;
+      clip-path: url(#archClip);
+      -webkit-clip-path: url(#archClip);
+      background:
+        radial-gradient(ellipse at 50% 30%, #fffdf7 0%, #fbeee2 55%, #f3dcc8 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 1;
+    }
+
+    .arch-window img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      object-position: center bottom;
+    }
+
+    .arch-tip {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      width: 22px;
+      height: 22px;
+      margin-left: -11px;
+      z-index: 3;
+    }
+    .arch-tip svg { width: 100%; height: 100%; display: block; }
+
+    .rings {
+      width: 76px;
+      height: 44px;
+      margin-top: -22px;
+      position: relative;
+      z-index: 4;
+    }
+    .rings svg { width: 100%; height: 100%; display: block; }
+
+    /* =========================================================
+       3. TITLE + INTRO
+       ========================================================= */
+    .card-intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .invite-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(20px, 5.4vw, 26px);
+      font-weight: 700;
+      color: var(--maroon-deep);
+      letter-spacing: 1.5px;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .invite-title-hi {
+      font-family: 'Noto Serif Devanagari', serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1.5;
+    }
+
+    .intro-text {
+      font-size: clamp(15px, 3.9vw, 17px);
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      max-width: 400px;
+      margin-top: 6px;
+    }
+
+    /* =========================================================
+       4. COUPLE NAMES
+       ========================================================= */
+    .couple-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .couple-name {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(46px, 13vw, 60px);
+      font-weight: 400;
+      color: var(--maroon-deep);
+      line-height: 1.15;
+      white-space: nowrap;
+      padding: 0 12px;
+    }
+
+    .couple-devanagari {
+      font-family: 'Noto Serif Devanagari', serif;
+      font-size: clamp(17px, 4.6vw, 20px);
+      font-weight: 600;
+      color: var(--gold-dark);
+      letter-spacing: 0.5px;
+      line-height: 1.4;
+    }
+
+    .couple-knot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 70%;
+      margin: 4px 0 2px;
+    }
+
+    .knot-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+    }
+
+    .knot-amp {
+      font-family: 'Great Vibes', cursive;
+      font-size: 38px;
+      color: var(--gold-primary);
+      line-height: 1;
+      padding: 0 4px;
+    }
+
+    .invite-line {
+      font-size: clamp(15px, 3.9vw, 17px);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      max-width: 380px;
+    }
+
+    /* =========================================================
+       5. CEREMONY BOX
+       ========================================================= */
+    .ceremony-box {
+      position: relative;
+      width: 100%;
+      background: linear-gradient(160deg, rgba(255, 253, 247, 0.96) 0%, rgba(255, 248, 235, 0.92) 100%);
+      border-radius: 12px;
+      padding: 22px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(90, 40, 10, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      overflow: hidden;
+    }
+
+    .ceremony-box::before {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border: 1.5px solid rgba(184, 134, 11, 0.35);
+      border-radius: 9px;
+      pointer-events: none;
+    }
+
+    .ceremony-box::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 2px solid rgba(184, 134, 11, 0.5);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .corner-ornament {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      z-index: 2;
+      opacity: 0.7;
+    }
+    .corner-ornament svg { width: 100%; height: 100%; fill: var(--gold-primary); display: block; }
+    .corner-tl { top: -1px; left: -1px; }
+    .corner-tr { top: -1px; right: -1px; transform: scaleX(-1); }
+    .corner-bl { bottom: -1px; left: -1px; transform: scaleY(-1); }
+    .corner-br { bottom: -1px; right: -1px; transform: scale(-1, -1); }
+
+    .ceremony-title-eng {
+      font-family: 'Cinzel', serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--maroon-deep);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ceremony-divider {
+      width: 40%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+      margin: 6px 0 4px;
+    }
+
+    .ceremony-hindi-title {
+      font-family: 'Noto Serif Devanagari', serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1.5;
+    }
+
+    .ceremony-date {
+      font-size: clamp(18px, 4.8vw, 21px);
+      font-weight: 700;
+      color: var(--maroon-rich);
+      line-height: 1.3;
+      margin-top: 6px;
+    }
+
+    .ceremony-meta {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      margin: 10px 0 4px;
+      border-top: 1px solid rgba(184, 134, 11, 0.4);
+      border-bottom: 1px solid rgba(184, 134, 11, 0.4);
+      width: 100%;
+      max-width: 360px;
+    }
+
+    .meta-item {
+      flex: 1;
+      padding: 7px 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .meta-item + .meta-item {
+      border-left: 1px solid rgba(184, 134, 11, 0.4);
+    }
+
+    .meta-label {
+      font-family: 'Cinzel', serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+    }
+
+    .meta-value {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink-dark);
+      line-height: 1.25;
+    }
+
+    .ceremony-venue {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      margin-top: 8px;
+    }
+
+    .ceremony-venue strong {
+      font-family: 'Cinzel', serif;
+      font-size: 11.5px;
+      letter-spacing: 1px;
+      color: var(--maroon-deep);
+      display: block;
+      margin-bottom: 1px;
+    }
+
+    .ceremony-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      width: 100%;
+      max-width: 380px;
+      margin-top: 14px;
+    }
+
+    .venue-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      background: linear-gradient(135deg, #d4af37 0%, #aa7c11 50%, #d4af37 100%);
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 9px 10px;
+      border-radius: 18px;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 2px 8px rgba(170, 124, 17, 0.35);
+      cursor: pointer;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .venue-btn:hover,
+    .venue-btn:focus-visible {
+      background: linear-gradient(135deg, #e5c158 0%, #be8d18 50%, #e5c158 100%);
+    }
+
+    .venue-btn:focus-visible {
+      outline: 2px solid var(--maroon-rich);
+      outline-offset: 2px;
+    }
+
+    .venue-btn.outline {
+      background: rgba(255, 250, 240, 0.9);
+      color: var(--maroon-deep);
+      border: 1px solid rgba(184, 134, 11, 0.7);
+      box-shadow: 0 2px 8px rgba(170, 124, 17, 0.15);
+    }
+
+    .venue-btn.outline:hover,
+    .venue-btn.outline:focus-visible {
+      background: #fff3d6;
+    }
+
+    .venue-btn svg {
+      width: 13px;
+      height: 13px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .closing-line {
+      font-size: clamp(16px, 4.2vw, 18px);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--maroon-rich);
+      line-height: 1.4;
+      max-width: 360px;
+    }
+
+    /* =========================================================
+       6. FOOTER
+       ========================================================= */
+    .card-footer {
+      width: 100%;
+      border-top: 1px solid rgba(184, 134, 11, 0.35);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-blessing {
+      font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+      font-size: 18px;
+      color: var(--maroon-deep);
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+
+    .footer-flourish {
+      width: 220px;
+      height: 24px;
+      opacity: 0.85;
+    }
+    .footer-flourish svg { width: 100%; height: 100%; display: block; }
+
+    /* Mandala watermark */
+    .bottom-mandala-watermark {
+      position: absolute;
+      bottom: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 380px;
+      height: 380px;
+      opacity: 0.08;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .bottom-mandala-watermark svg { width: 100%; height: 100%; }
+
+    /* =========================================================
+       MOBILE (full-bleed card, natural scroll)
+       ========================================================= */
+    @media (max-width: 560px) {
+      .page {
+        padding: 0;
+      }
+
+      .invite-card {
+        max-width: none;
+        min-height: 100vh;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: max(22px, env(safe-area-inset-top)) 22px 34px;
+      }
+
+      .card-corner {
+        width: 44px;
+        height: 44px;
+      }
+
+      .shloka-title {
+        font-size: 17px;
+      }
+
+      .shloka-flourish {
+        width: 28px;
+      }
+
+      .ceremony-box {
+        padding: 20px 14px 18px;
+      }
+
+      .venue-btn {
+        font-size: 10.5px;
+        letter-spacing: 0.3px;
+        padding: 9px 6px;
+        gap: 5px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .invite-card {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .ceremony-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .shloka-flourish {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Shared SVG definitions -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Indian arch shape, in 0–1 bounding-box units -->
+      <clipPath id="archClip" clipPathUnits="objectBoundingBox">
+        <path d="M0,1 L0,0.36 C0,0.17 0.28,0.12 0.42,0.065 Q0.48,0.04 0.5,0 Q0.52,0.04 0.58,0.065 C0.72,0.12 1,0.17 1,0.36 L1,1 Z"/>
+      </clipPath>
+      <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#d4af37"/>
+        <stop offset="50%" stop-color="#b8860b"/>
+        <stop offset="100%" stop-color="#d4af37"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <main class="page">
+    <article class="invite-card" aria-label="Engagement invitation of Hanir and Darshana">
+
+      <!-- Card corner flourishes -->
+      <span class="card-corner tl" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none"><path d="M4 56 V14 C4 8, 8 4, 14 4 H56" stroke="#b8860b" stroke-width="1.4"/><path d="M10 40 C10 22, 22 10, 40 10" stroke="#b8860b" stroke-width="1" opacity="0.7"/><path d="M14 14 C20 8, 28 10, 26 18 C24 24, 16 22, 14 14 Z" fill="#b8860b" opacity="0.55"/><circle cx="12" cy="12" r="2.4" fill="#b8860b"/><circle cx="44" cy="10" r="1.6" fill="#b8860b"/><circle cx="10" cy="44" r="1.6" fill="#b8860b"/></svg></span>
+      <span class="card-corner tr" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none"><path d="M4 56 V14 C4 8, 8 4, 14 4 H56" stroke="#b8860b" stroke-width="1.4"/><path d="M10 40 C10 22, 22 10, 40 10" stroke="#b8860b" stroke-width="1" opacity="0.7"/><path d="M14 14 C20 8, 28 10, 26 18 C24 24, 16 22, 14 14 Z" fill="#b8860b" opacity="0.55"/><circle cx="12" cy="12" r="2.4" fill="#b8860b"/><circle cx="44" cy="10" r="1.6" fill="#b8860b"/><circle cx="10" cy="44" r="1.6" fill="#b8860b"/></svg></span>
+      <span class="card-corner bl" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none"><path d="M4 56 V14 C4 8, 8 4, 14 4 H56" stroke="#b8860b" stroke-width="1.4"/><path d="M10 40 C10 22, 22 10, 40 10" stroke="#b8860b" stroke-width="1" opacity="0.7"/><path d="M14 14 C20 8, 28 10, 26 18 C24 24, 16 22, 14 14 Z" fill="#b8860b" opacity="0.55"/><circle cx="12" cy="12" r="2.4" fill="#b8860b"/><circle cx="44" cy="10" r="1.6" fill="#b8860b"/><circle cx="10" cy="44" r="1.6" fill="#b8860b"/></svg></span>
+      <span class="card-corner br" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none"><path d="M4 56 V14 C4 8, 8 4, 14 4 H56" stroke="#b8860b" stroke-width="1.4"/><path d="M10 40 C10 22, 22 10, 40 10" stroke="#b8860b" stroke-width="1" opacity="0.7"/><path d="M14 14 C20 8, 28 10, 26 18 C24 24, 16 22, 14 14 Z" fill="#b8860b" opacity="0.55"/><circle cx="12" cy="12" r="2.4" fill="#b8860b"/><circle cx="44" cy="10" r="1.6" fill="#b8860b"/><circle cx="10" cy="44" r="1.6" fill="#b8860b"/></svg></span>
+
+      <div class="card-content">
+
+        <!-- 1. SACRED GANESH HEADER -->
+        <header class="card-header">
+          <div class="shloka-badge">
+            <svg class="shloka-flourish" viewBox="0 0 45 16" fill="none" aria-hidden="true">
+              <path d="M45 8 H16 C12 8, 8 4, 4 4 C1 4, 0 7, 3 9 C6 11, 11 9, 13 8" stroke="#b8860b" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M10 8 C7 5, 3 6, 5 9 C6 10, 8 10, 10 8 Z" fill="#b8860b" opacity="0.85"/>
+              <circle cx="2" cy="7" r="1.5" fill="#b8860b"/>
+              <circle cx="24" cy="8" r="1.5" fill="#b8860b"/>
+              <circle cx="36" cy="8" r="1.2" fill="#b8860b"/>
+            </svg>
+
+            <p class="shloka-title" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+
+            <svg class="shloka-flourish" viewBox="0 0 45 16" fill="none" aria-hidden="true">
+              <path d="M0 8 H29 C33 8, 37 4, 41 4 C44 4, 45 7, 42 9 C39 11, 34 9, 32 8" stroke="#b8860b" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M35 8 C38 5, 42 6, 40 9 C39 10, 37 10, 35 8 Z" fill="#b8860b" opacity="0.85"/>
+              <circle cx="43" cy="7" r="1.5" fill="#b8860b"/>
+              <circle cx="21" cy="8" r="1.5" fill="#b8860b"/>
+              <circle cx="9" cy="8" r="1.2" fill="#b8860b"/>
+            </svg>
+          </div>
+
+          <div class="header-toran-pattern" aria-hidden="true">
+            <svg viewBox="0 0 280 14" fill="none">
+              <path d="M0 2 C25 2, 35 10, 50 10 C65 10, 75 2, 100 2 C125 2, 135 10, 150 10 C165 10, 175 2, 200 2 C225 2, 235 10, 250 10 C265 10, 275 2, 280 2" stroke="url(#toranGold)" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="50" cy="11" r="1.8" fill="#b8860b"/>
+              <circle cx="100" cy="3" r="1.5" fill="#b8860b"/>
+              <circle cx="150" cy="11" r="1.8" fill="#b8860b"/>
+              <circle cx="200" cy="3" r="1.5" fill="#b8860b"/>
+              <circle cx="250" cy="11" r="1.8" fill="#b8860b"/>
+              <defs>
+                <linearGradient id="toranGold" x1="0" y1="6" x2="280" y2="6" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#b8860b" stop-opacity="0"/>
+                  <stop offset="20%" stop-color="#b8860b" stop-opacity="0.9"/>
+                  <stop offset="50%" stop-color="#d4af37" stop-opacity="1"/>
+                  <stop offset="80%" stop-color="#b8860b" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="#b8860b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </header>
+
+        <!-- 2. COUPLE ILLUSTRATION IN GOLD ARCH -->
+        <section class="arch-section" aria-label="Hanir and Darshana">
+          <div class="arch-frame">
+            <span class="arch-tip" aria-hidden="true">
+              <svg viewBox="0 0 22 22"><path d="M11 1 C13 6, 16 9, 21 11 C16 13, 13 16, 11 21 C9 16, 6 13, 1 11 C6 9, 9 6, 11 1 Z" fill="#b8860b"/><circle cx="11" cy="11" r="2.6" fill="#fffaf0"/></svg>
+            </span>
+
+            <svg class="arch-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,100 L0,36 C0,17 28,12 42,6.5 Q48,4 50,0 Q52,4 58,6.5 C72,12 100,17 100,36 L100,100" fill="none" stroke="url(#goldStroke)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+            </svg>
+
+            <div class="arch-window">
+              <img src="./public/images/couple.png" width="1010" height="998" alt="Illustrated portrait of Hanir and Darshana" loading="eager" decoding="async">
+            </div>
+
+            <svg class="arch-outline-inner" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,100 L0,36 C0,17 28,12 42,6.5 Q48,4 50,0 Q52,4 58,6.5 C72,12 100,17 100,36 L100,100 Z" fill="none" stroke="#b8860b" stroke-opacity="0.6" stroke-width="1" vector-effect="non-scaling-stroke"/>
+            </svg>
+          </div>
+
+          <!-- Engagement rings -->
+          <div class="rings" aria-hidden="true">
+            <svg viewBox="0 0 76 44" fill="none">
+              <ellipse cx="38" cy="38" rx="30" ry="4" fill="#b8860b" opacity="0.12"/>
+              <circle cx="29" cy="24" r="13" stroke="url(#goldStroke)" stroke-width="3.2" fill="rgba(255,250,240,0.0)"/>
+              <circle cx="47" cy="24" r="13" stroke="url(#goldStroke)" stroke-width="3.2"/>
+              <circle cx="29" cy="24" r="13" stroke="#fff5db" stroke-width="0.8" opacity="0.7"/>
+              <circle cx="47" cy="24" r="13" stroke="#fff5db" stroke-width="0.8" opacity="0.7"/>
+              <path d="M47 4 L51 8 L47 12 L43 8 Z" fill="#fffaf0" stroke="#b8860b" stroke-width="1"/>
+              <path d="M43 8 H51" stroke="#b8860b" stroke-width="0.6"/>
+            </svg>
+          </div>
+        </section>
+
+        <!-- 3. TITLE + INTRO -->
+        <div class="card-intro">
+          <h1 class="invite-title">Engagement Invitation</h1>
+          <p class="invite-title-hi" lang="hi">सगाई समारोह</p>
+          <p class="intro-text">
+            With the blessings of Almighty, we cordially invite you to celebrate the Engagement Ceremony of
+          </p>
+        </div>
+
+        <!-- 4. COUPLE NAMES -->
+        <section class="couple-hero" aria-label="The couple">
+          <h2 class="couple-name">Hanir</h2>
+          <p class="couple-devanagari" lang="hi">हनिर</p>
+
+          <div class="couple-knot" aria-hidden="true">
+            <span class="knot-line"></span>
+            <span class="knot-amp">&amp;</span>
+            <span class="knot-line"></span>
+          </div>
+
+          <h2 class="couple-name">Darshana</h2>
+          <p class="couple-devanagari" lang="hi">दर्शना</p>
+        </section>
+
+        <p class="invite-line">
+          Request the honor of your presence as we celebrate our love and commitment
+        </p>
+
+        <!-- 5. CEREMONY DETAILS -->
+        <section class="ceremony-box" aria-label="Ceremony details">
+          <span class="corner-ornament corner-tl" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M0 0 Q20 0 20 20 Q20 10 10 10 Q10 20 0 20 Z" opacity="0.6"/><path d="M0 0 L6 0 L6 2 L2 2 L2 6 L0 6 Z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+          <span class="corner-ornament corner-tr" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M0 0 Q20 0 20 20 Q20 10 10 10 Q10 20 0 20 Z" opacity="0.6"/><path d="M0 0 L6 0 L6 2 L2 2 L2 6 L0 6 Z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+          <span class="corner-ornament corner-bl" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M0 0 Q20 0 20 20 Q20 10 10 10 Q10 20 0 20 Z" opacity="0.6"/><path d="M0 0 L6 0 L6 2 L2 2 L2 6 L0 6 Z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+          <span class="corner-ornament corner-br" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M0 0 Q20 0 20 20 Q20 10 10 10 Q10 20 0 20 Z" opacity="0.6"/><path d="M0 0 L6 0 L6 2 L2 2 L2 6 L0 6 Z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+
+          <h3 class="ceremony-title-eng">Engagement Ceremony</h3>
+          <div class="ceremony-divider" aria-hidden="true"></div>
+          <p class="ceremony-hindi-title" lang="hi">सगाई</p>
+          <p class="ceremony-date">Wednesday, 16 December 2026</p>
+
+          <div class="ceremony-meta">
+            <div class="meta-item">
+              <span class="meta-label">Date</span>
+              <span class="meta-value">16 Dec 2026</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Day</span>
+              <span class="meta-value">Wednesday</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Time</span>
+              <span class="meta-value">11:00 AM</span>
+            </div>
+          </div>
+
+          <p class="ceremony-venue">
+            <strong>Venue</strong>
+            773/33 Shivam Nagar-4, Khote Nagar, Jalgaon
+          </p>
+
+          <div class="ceremony-actions">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=773%2F33+Shivam+Nagar-4%2C+Khote+Nagar%2C+Jalgaon" target="_blank" rel="noopener noreferrer" class="venue-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Venue Map</span>
+            </a>
+            <button type="button" class="venue-btn outline" id="addToCalendar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5h5v5h-5z"/></svg>
+              <span>Add to Calendar</span>
+            </button>
+          </div>
+        </section>
+
+        <p class="closing-line">
+          Join us as we exchange rings and begin our beautiful journey together
+        </p>
+
+        <!-- 6. FOOTER -->
+        <footer class="card-footer">
+          <p class="footer-blessing" lang="sa">॥ शुभम् भवतु ॥</p>
+          <div class="footer-flourish" aria-hidden="true">
+            <svg viewBox="0 0 240 28" fill="none">
+              <path d="M120 4 C116 11, 108 14, 95 14 C75 14, 40 14, 0 14" stroke="url(#flourishGradL)" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M120 4 C124 11, 132 14, 145 14 C165 14, 200 14, 240 14" stroke="url(#flourishGradR)" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M120 6 C115 12, 112 17, 120 22 C128 17, 125 12, 120 6 Z" fill="#b8860b" opacity="0.85"/>
+              <path d="M120 10 C110 14, 106 18, 114 22 C118 19, 118 15, 120 10 Z" fill="#b8860b" opacity="0.65"/>
+              <path d="M120 10 C130 14, 134 18, 126 22 C122 19, 122 15, 120 10 Z" fill="#b8860b" opacity="0.65"/>
+              <circle cx="120" cy="24" r="2" fill="#b8860b"/>
+              <circle cx="85" cy="14" r="2" fill="#b8860b"/>
+              <circle cx="155" cy="14" r="2" fill="#b8860b"/>
+              <circle cx="45" cy="14" r="1.5" fill="#b8860b" opacity="0.7"/>
+              <circle cx="195" cy="14" r="1.5" fill="#b8860b" opacity="0.7"/>
+              <defs>
+                <linearGradient id="flourishGradL" x1="0" y1="14" x2="120" y2="14" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#b8860b" stop-opacity="0"/>
+                  <stop offset="60%" stop-color="#b8860b" stop-opacity="0.8"/>
+                  <stop offset="100%" stop-color="#b8860b" stop-opacity="1"/>
+                </linearGradient>
+                <linearGradient id="flourishGradR" x1="120" y1="14" x2="240" y2="14" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#b8860b" stop-opacity="1"/>
+                  <stop offset="40%" stop-color="#b8860b" stop-opacity="0.8"/>
+                  <stop offset="100%" stop-color="#b8860b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </footer>
+      </div>
+
+      <!-- BACKGROUND MANDALA WATERMARK -->
+      <div class="bottom-mandala-watermark" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="92" stroke="#b8860b" stroke-width="1" stroke-dasharray="3 3"/>
+          <circle cx="100" cy="100" r="85" stroke="#b8860b" stroke-width="1.5"/>
+          <circle cx="100" cy="100" r="70" stroke="#b8860b" stroke-width="1"/>
+          <defs>
+            <g id="mandalaPetal">
+              <path d="M100 35 C94 55, 88 70, 100 85 C112 70, 106 55, 100 35 Z" stroke="#b8860b" stroke-width="1.2"/>
+              <circle cx="100" cy="28" r="2.5" fill="#b8860b"/>
+              <path d="M100 50 Q96 65 100 75 Q104 65 100 50 Z" fill="#b8860b" opacity="0.4"/>
+            </g>
+          </defs>
+          <use href="#mandalaPetal"/>
+          <use href="#mandalaPetal" transform="rotate(30 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(60 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(90 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(120 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(150 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(180 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(210 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(240 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(270 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(300 100 100)"/>
+          <use href="#mandalaPetal" transform="rotate(330 100 100)"/>
+          <circle cx="100" cy="100" r="25" stroke="#b8860b" stroke-width="1.5"/>
+          <circle cx="100" cy="100" r="18" stroke="#b8860b" stroke-width="1" stroke-dasharray="2 2"/>
+          <circle cx="100" cy="100" r="10" fill="#b8860b" opacity="0.25"/>
+          <circle cx="100" cy="100" r="4" fill="#b8860b"/>
+        </svg>
+      </div>
+
+    </article>
+  </main>
+
+  <script>
+    // "Add to Calendar" — builds an .ics file for the engagement and downloads it.
+    (function () {
+      var btn = document.getElementById('addToCalendar');
+      if (!btn) return;
+
+      function stamp(d) {
+        return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+      }
+
+      btn.addEventListener('click', function () {
+        var lines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Hanir and Darshana//Engagement Invitation//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          'BEGIN:VEVENT',
+          'UID:hanir-darshana-engagement-20261216@invitation',
+          'DTSTAMP:' + stamp(new Date()),
+          // 11:00 AM IST (UTC+5:30) = 05:30 UTC; 2 hours long
+          'DTSTART:20261216T053000Z',
+          'DTEND:20261216T073000Z',
+          'SUMMARY:Hanir & Darshana — Engagement Ceremony',
+          'LOCATION:773/33 Shivam Nagar-4\\, Khote Nagar\\, Jalgaon',
+          'DESCRIPTION:Join us as we exchange rings and begin our beautiful journey together.',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ];
+
+        var blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'hanir-darshana-engagement.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      });
+    })();
+  </script>
+</body>
+</html>
